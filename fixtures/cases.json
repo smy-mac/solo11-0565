@@ -1,0 +1,14 @@
+{
+  "alpha-normal": {"mode":"joint","waves":{"A":{"H":1,"p":0},"B":{"H":1,"p":0}}},
+  "alpha-recovery": {"mode":"joint","waves":{"A":{"H":1,"p":0},"B":{"H":1,"p":0}}},
+  "beta-normal": {"mode":"joint","waves":{"A":{"H":1,"p":0},"B":{"H":1,"p":0}}},
+  "beta-recovery": {"mode":"joint","waves":{"A":{"H":1,"p":0},"B":{"H":1,"p":0}}},
+  "gamma-normal": {"mode":"joint","waves":{"A":{"H":2,"p":0},"B":{"H":2,"p":0}}},
+  "gamma-recovery": {"mode":"joint","waves":{"A":{"H":2,"p":0},"B":{"H":0,"p":0}}},
+  "phase": {"mode":"joint","waves":{"A":{"H":1,"p":2},"B":{"H":0,"p":0}}},
+  "hull-centered": {"mode":"hull"},
+  "hull-biased": {"mode":"hull"},
+  "chamber-normal": {"mode":"chamber"},
+  "chamber-limit": {"mode":"chamber"},
+  "moor-loss": {"mode":"moor"}
+}
